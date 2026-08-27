@@ -1,0 +1,18 @@
+{
+  "name": "antigravity-integration",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Standalone Antigravity (Google Cloud Code Assist) integration for Codex: OAuth onboarding, token sessions, project provisioning, model-aware request shaping, and a streaming gateway.",
+  "type": "module",
+  "engines": {
+    "node": ">=22.19.0"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.mjs"
+  },
+  "dependencies": {
+    "proper-lockfile": "4.1.2",
+    "undici": "8.10.0"
+  },
+  "license": "MIT"
+}
